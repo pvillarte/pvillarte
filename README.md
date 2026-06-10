@@ -1,49 +1,27 @@
-# Hi, I'm Pablo 👋
+# Pablo Villarte
 
-Software Engineering student at Universidad San Jorge (Zaragoza), currently interning at the SVIT research group.
+Software Engineering student at Universidad San Jorge (Zaragoza), currently an intern at the [SVIT research group](https://svit.usj.es/), where I support the team's research on using large language models to generate software models — for traditional domains like UML and for video games.
 
-I like working close to the problem — whether that's Android apps, low-level networking, or data pipelines.
+Outside that, I build things across the stack: Android apps, networking from the socket level up, and the occasional desktop tool.
 
-## 🛠 Tech stack
+## At SVIT
 
-Languages:
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/kotlin/kotlin-original.svg" title="Kotlin" alt="Kotlin" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" title="C#" alt="C#" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="40" height="40"/>
-</div>
+I work as an intern supporting the group's research on LLM-based software model generation (UML and game domains), and helping with its day-to-day running — social media, internal coordination, and the website.
 
-Mobile & backend:
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/android/android-original-wordmark.svg" title="Android" alt="Android" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-original-wordmark.svg" title="Firebase" alt="Firebase" width="40" height="40"/>
-</div>
+I also handled the full migration of the group's website, moving all its content from the old platform to a new MongoDB-backed site.
 
-Databases:
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="MongoDB" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/microsoftsqlserver/microsoftsqlserver-original-wordmark.svg" title="SQL Server" alt="SQL Server" width="40" height="40"/>
-</div>
+## Selected projects
 
-Tools:
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/androidstudio/androidstudio-original.svg" title="Android Studio" alt="Android Studio" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/visualstudio/visualstudio-original.svg" title="Visual Studio" alt="Visual Studio" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="40" height="40"/>
-</div>
+**[http-nc2](https://github.com/pvillarte/http-nc2)** — An HTTP/1.1 client and server written in Java over raw TCP sockets, no HTTP libraries. Includes a GUI client, a CLI, a small REST API and a test suite. The kind of project where you learn how the web actually works underneath.
 
-## 🔭 Featured projects
+**[phuture-films](https://github.com/pvillarte/phuture-films)** — Offline-first Android movie catalogue in Kotlin. Uses Room for local storage, pulls metadata and posters from TMDB, and reconciles with a REST backend once the connection is back.
 
-**[http-nc2](https://github.com/pvillarte/http-nc2)** — HTTP/1.1 client & server built over raw TCP sockets in Java, with no libraries. GUI + CLI client, REST API, and full test suite.
+**[USJ-Chat](https://github.com/pvillarte/USJ-Chat)** — Real-time chat for Android in Kotlin, backed by Firebase. Multiple chats, unread tracking, and an emoji picker for naming rooms.
 
-**[phuture-films](https://github.com/pvillarte/phuture-films)** — Android movie catalogue app in Kotlin. Offline-first with Room, auto-fills metadata from TMDB, syncs with a REST backend when back online.
+## Tools of the trade
 
-**[USJ-Chat](https://github.com/pvillarte/USJ-Chat)** — Real-time Android chat app in Kotlin backed by Firebase Realtime Database. Multi-chat, unread indicators, emoji picker.
+Java · Kotlin · Python · C# · C++ · SQL (PostgreSQL, SQL Server) · MongoDB
 
-## 🔗 Links
+## Find me
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-villarte-b4a652151/)
+[LinkedIn](https://www.linkedin.com/in/pablo-villarte-b4a652151/)
